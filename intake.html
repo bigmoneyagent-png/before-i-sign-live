@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Before I Sign — Send your lease</title>
+  <meta name="description" content="After payment, here’s how to send your lease for a deeper Before I Sign brief." />
+  <style>
+    :root{--bg:#f7f4ee;--card:#fffdf9;--ink:#15202b;--muted:#56616d;--line:#e8e0d3;--accent:#1f3b73;--accent2:#b06a2b;--good:#0f7a4e}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+    .wrap{max-width:920px;margin:0 auto;padding:24px 18px 64px}
+    .nav{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
+    .brand{font-weight:800;text-decoration:none;color:inherit}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 10px 30px rgba(21,32,43,.05)}
+    .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);font-weight:800}
+    h1{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0 14px;letter-spacing:-.02em}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;margin-bottom:10px}
+    .btn{display:inline-block;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid var(--line);transition:box-shadow .15s ease, transform .05s ease}
+    .btn:hover{box-shadow:0 6px 18px rgba(21,32,43,.08)}
+    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .btn.secondary{background:#fff;color:var(--ink)}
+    .notice{margin-top:18px;padding:16px;border:1px dashed var(--line);border-radius:16px;background:#fff}
+    code{background:#f1ece3;padding:2px 6px;border-radius:8px}
+    .footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+    .footer a{color:var(--accent);text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="nav">
+      <a class="brand" href="index.html">← Before I Sign</a>
+      <a class="btn secondary" href="checkout.html">Back to checkout</a>
+    </section>
+
+    <section class="card">
+      <div class="eyebrow">Paid intake</div>
+      <h1>Send your lease for the deeper brief.</h1>
+      <p class="muted">This is the page buyers see right after payment. It’s built to work two ways: plug in an external intake form, or use the fallback email instructions below.</p>
+
+      <div class="grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Pay</h3>
+          <p class="muted">Use the checkout page to collect the one-time payment.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Send the lease</h3>
+          <p class="muted">Either redirect to a Tally/Typeform upload form, or have the buyer email the lease and payment receipt.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Get the brief</h3>
+          <p class="muted">Promise the written brief within <span id="turnaroundOut">24</span> hours unless you manually change the offer.</p>
+        </div>
+      </div>
+
+      <div class="notice" id="intakeStatus">
+        <strong>Ready to launch:</strong> the direct intake form is wired. If anything goes wrong, the fallback support email below still works.
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" href="#" id="intakeCta">Open intake form</a>
+        <a class="btn secondary" href="#" id="emailCta">Email support instead</a>
+      </div>
+
+      <div class="notice">
+        <strong>Fallback email instructions</strong>
+        <p class="muted" style="margin:8px 0 0">If you are not using a form yet, have buyers email: (1) their lease PDF or photos, (2) the property state, (3) their main concern, and (4) their payment receipt screenshot.</p>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div>
+        <strong>Before I Sign</strong><br />
+        <span class="muted">Informational review only. Not legal advice.</span>
+      </div>
+      <div>
+        <a href="index.html">Home</a> ·
+        <a href="pricing.html">Pricing</a> ·
+        <a href="before-i-sign-app/privacy.html">Privacy</a> ·
+        <a href="before-i-sign-app/support.html">Support</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script>
+    const cfg = window.BEFORE_I_SIGN_CONFIG || {};
+    const turnaround = cfg.turnaroundHours || 24;
+    const intakeCta = document.getElementById('intakeCta');
+    const emailCta = document.getElementById('emailCta');
+    const status = document.getElementById('intakeStatus');
+    document.getElementById('turnaroundOut').textContent = turnaround;
+
+    if (cfg.intakeUrl) {
+      intakeCta.href = cfg.intakeUrl;
+      status.innerHTML = `<strong>Ready to launch:</strong> intake is wired. Buyers can submit their lease directly after payment.`;
+    } else {
+      intakeCta.addEventListener('click', function (e) {
+        e.preventDefault();
+        alert('No direct intake form is wired yet. Use the email button below, or add an intakeUrl in before-i-sign-site/config.js later.');
+      });
+    }
+
+    const supportEmail = cfg.supportEmail || 'support@beforeisign.app';
+    emailCta.href = `mailto:${supportEmail}?subject=Before%20I%20Sign%20paid%20lease%20brief&body=Hi,%0D%0A%0D%0AI%20paid%20for%20the%20Pro%20lease%20brief.%20Attached%20are%20my%20lease%20and%20payment%20receipt.%0D%0A%0D%0AState:%0D%0AMain%20concern:%0D%0ADeadline%20to%20sign:%0D%0A`;
+  </script>
+</body>
+</html>

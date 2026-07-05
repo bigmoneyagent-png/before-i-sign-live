@@ -1,0 +1,17 @@
+{
+  "name": "Before I Sign",
+  "short_name": "Before I Sign",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "description": "Take a picture of a contract and get the traps in plain English.",
+  "icons": [
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

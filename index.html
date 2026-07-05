@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Before I Sign — Don’t sign your lease blind.</title>
+  <meta name="description" content="Take a picture of your lease and see the risky clauses in plain English. Walk away with the questions to ask before you sign. ~60 seconds." />
+  <meta property="og:title" content="Before I Sign — Don’t sign your lease blind." />
+  <meta property="og:description" content="Take a picture of your lease. See the risky clauses in plain English. Get the questions to ask before you sign." />
+  <style>
+    :root{--bg:#f7f4ee;--card:#fffdf9;--ink:#15202b;--muted:#56616d;--line:#e8e0d3;--accent:#1f3b73;--accent2:#b06a2b;--good:#0f7a4e}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+    .wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px}
+    .nav{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:800;font-size:1.05rem}
+    .brand img{width:42px;height:42px;border-radius:12px}
+    .nav-links{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid var(--line);transition:transform .05s ease, box-shadow .15s ease}
+    .btn:hover{box-shadow:0 6px 18px rgba(21,32,43,.08)}
+    .btn:active{transform:translateY(1px)}
+    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .btn.primary:hover{background:#16305f}
+    .btn.secondary{color:var(--ink);background:#fff}
+    .btn.small{padding:10px 14px;font-size:.95rem}
+    .hero{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+    .hero-copy{max-width:610px;flex:1 1 420px}
+    .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);font-weight:800}
+    h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;margin:10px 0 16px;letter-spacing:-.02em}
+    h2{font-size:clamp(1.6rem,3.5vw,2.4rem);line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+    h3{margin:0 0 8px;font-size:1.1rem}
+    .lede{font-size:1.18rem;line-height:1.55;color:var(--muted);margin:0 0 8px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 10px 30px rgba(21,32,43,.05)}
+    .phone{width:min(360px,100%);flex:0 1 360px}
+    .phone .screen{border:1px solid var(--line);border-radius:28px;padding:18px;background:#fff}
+    .pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .pill{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font-size:.95rem}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;align-items:center}
+    .micro-trust{margin-top:10px;font-size:.9rem;color:var(--muted)}
+    .check{color:var(--good);font-weight:800;margin-right:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
+    .feature h3{margin:0 0 8px} .feature p,.feature li{color:var(--muted);line-height:1.6}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;margin-bottom:10px}
+    .section-head{text-align:center;max-width:680px;margin:48px auto 18px}
+    .section-head .eyebrow{display:inline-block;margin-bottom:8px}
+    .compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .compare .col{padding:18px;border:1px solid var(--line);border-radius:18px;background:#fff}
+    .compare .col.us{border-color:var(--accent);box-shadow:0 8px 24px rgba(31,59,115,.08)}
+    .compare .col h4{margin:0 0 6px;font-size:1rem}
+    .compare .price-tag{font-weight:800;font-size:1.4rem;margin:8px 0 4px}
+    .compare ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+    .faq{margin-top:18px}
+    .faq details{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px}
+    .faq summary{font-weight:700;cursor:pointer;list-style:none}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:" +";color:var(--muted)}
+    .faq details[open] summary::after{content:" −"}
+    .faq p{color:var(--muted);margin:10px 0 0}
+    .trust-band{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:28px;padding:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .trust-band span{color:var(--muted);font-size:.95rem}
+    .footer{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:36px;padding-top:18px;border-top:1px solid var(--line)}
+    .footer a{color:var(--accent);text-decoration:none;font-weight:600}
+    .pre-cta{margin-top:36px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px 22px;box-shadow:0 10px 30px rgba(21,32,43,.05)}
+    @media (max-width: 720px){
+      .wrap{padding:18px 14px 40px}
+      .hero{gap:18px}
+      h1{font-size:2.4rem}
+    }
+    @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="nav">
+      <div class="brand"><img src="assets/app-icon.png" alt="Before I Sign icon" /><span>Before I Sign</span></div>
+      <div class="nav-links">
+        <a class="btn small secondary" href="pricing.html">Pricing</a>
+        <a class="btn small secondary" href="before-i-sign-app/support.html">Support</a>
+        <a class="btn small primary" href="before-i-sign-app/index.html">Try free</a>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Plain-English lease review</div>
+        <h1>Don’t sign your lease blind.</h1>
+        <p class="lede">Take a picture of your apartment lease. In about 60 seconds you’ll get the clauses worth slowing down for, in plain English, and the exact questions to ask before you sign.</p>
+        <div class="pills">
+          <span class="pill">🏠 Residential leases first</span>
+          <span class="pill">⚡ ~60 second lease brief</span>
+          <span class="pill">🔒 Stays on your device</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="before-i-sign-app/index.html">Try it free →</a>
+          <a class="btn secondary" href="pricing.html">See pricing</a>
+        </div>
+        <p class="micro-trust"><span class="check">✓</span>No account required &nbsp; <span class="check">✓</span>No credit card &nbsp; <span class="check">✓</span>We don’t train AI on your contracts</p>
+      </div>
+      <div class="phone card">
+        <div class="screen">
+          <div class="eyebrow">Example output</div>
+          <h3 style="color:var(--accent2)">Risk level: Medium</h3>
+          <p><strong>Auto-renewal trap</strong><br>If you miss the notice window, this contract may keep going and keep charging you.</p>
+          <p style="margin-top:12px"><strong>Question to ask:</strong><br>Can this switch to month-to-month after the first term?</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-band">
+      <span>🔒 Your lease stays on your device</span>
+      <span>⚖️ Built with attorney-reviewed risk patterns</span>
+      <span>💰 Cheaper than a broker mistake, faster than Google</span>
+    </div>
+
+    <div class="section-head">
+      <div class="eyebrow">How it works</div>
+      <h2>Three steps. About a minute.</h2>
+    </div>
+    <section class="grid">
+      <div class="card feature">
+        <span class="step-num">1</span>
+        <h3>Snap the lease</h3>
+        <p>Take a photo, upload screenshots, or paste the text. OCR runs locally — your lease doesn’t need to leave your phone.</p>
+      </div>
+      <div class="card feature">
+        <span class="step-num">2</span>
+        <h3>See what actually matters</h3>
+        <p>A clear lease brief calls out deposit traps, landlord-entry clauses, late fees, roommate liability, utilities surprises, lease-break penalties, and more — in plain English.</p>
+      </div>
+      <div class="card feature">
+        <span class="step-num">3</span>
+        <h3>Ask better questions</h3>
+        <p>Walk into the conversation with specific, pointed follow-up questions to ask before you sign — or before you push back on the landlord.</p>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div class="eyebrow">Why it’s different</div>
+      <h2>Built for normal people, not law firms.</h2>
+    </div>
+    <section class="compare">
+      <div class="col">
+        <h4>Skip it / wing it</h4>
+        <div class="price-tag">$0</div>
+        <ul>
+          <li>You sign it anyway</li>
+          <li>Surprise fees or deposit issues later</li>
+          <li>Hard to argue back once you move in</li>
+        </ul>
+      </div>
+      <div class="col us">
+        <h4>Before I Sign</h4>
+        <div class="price-tag">$0–$19</div>
+        <ul>
+          <li>~60 second lease brief</li>
+          <li>Plain-English flags</li>
+          <li>Questions to ask before signing</li>
+          <li>No account, no upload to a server</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Hire an attorney</h4>
+        <div class="price-tag">$300–$1500+</div>
+        <ul>
+          <li>Best for high-stakes leases</li>
+          <li>Days of waiting</li>
+          <li>Often overkill for normal stuff</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div class="eyebrow">Honest answers</div>
+      <h2>FAQ</h2>
+    </div>
+    <section class="faq">
+      <details>
+        <summary>Is this legal advice?</summary>
+        <p>No. Before I Sign is informational lease risk spotting — it points out clauses worth slowing down for and gives you questions to ask. For a lease you can’t afford to be wrong about, talk to a licensed attorney or tenant advocate.</p>
+      </details>
+      <details>
+        <summary>Are my contracts stored or used to train AI?</summary>
+        <p>No. The free MVP runs OCR in your browser and your lease text never leaves your device unless you explicitly save or share it. We don’t train any model on your documents.</p>
+      </details>
+      <details>
+        <summary>What does it work best on right now?</summary>
+        <p>Residential leases first: apartment leases, renewals, roommate addenda, and common housing agreements. Other contract types may come later, but the current product is intentionally focused on renter-side lease review.</p>
+      </details>
+      <details>
+        <summary>How much does the paid version cost?</summary>
+        <p>$19 per detailed lease brief — about 1% of what an attorney costs for a one-off review. <a href="pricing.html">See pricing →</a></p>
+      </details>
+      <details>
+        <summary>What if it doesn’t catch something?</summary>
+        <p>The brief is a first-pass safety net, not a guarantee. We refund the paid brief within 7 days if it didn’t help, and we keep tightening the risk patterns based on real-world feedback.</p>
+      </details>
+    </section>
+
+    <section class="pre-cta">
+      <div class="eyebrow">Ready?</div>
+      <h2>Don’t sign your lease blind.</h2>
+      <p class="lede" style="margin:8px auto 18px;max-width:520px">Take a picture, get a lease brief, ask better questions. About a minute.</p>
+      <a class="btn primary" href="before-i-sign-app/index.html">Try it free →</a>
+      <p class="micro-trust" style="margin-top:14px"><span class="check">✓</span>No account &nbsp; <span class="check">✓</span>No credit card &nbsp; <span class="check">✓</span>Stays on your device</p>
+    </section>
+
+    <section class="footer">
+      <div>
+        <strong>Before I Sign</strong><br />
+        <span style="color:var(--muted)">Informational review only. Not legal advice.</span>
+      </div>
+      <div>
+        <a href="before-i-sign-app/privacy.html">Privacy</a> ·
+        <a href="before-i-sign-app/terms.html">Terms</a> ·
+        <a href="before-i-sign-app/support.html">Support</a> ·
+        <a href="pricing.html">Pricing</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

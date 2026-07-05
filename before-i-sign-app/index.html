@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Before I Sign — Lease risk check</title>
+  <meta name="description" content="Take a picture of any contract and get the risky clauses, plain-English explanations, and the questions to ask before you sign." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero card">
+      <span class="eyebrow">Before I Sign</span>
+      <h1>Don’t sign that contract blind.</h1>
+      <p class="lede">Take a picture of any contract — lease, freelance agreement, NDA, service contract, terms of service, anything. In about a minute you’ll get the clauses worth slowing down for, in plain English, plus the exact questions to ask before you sign.</p>
+      <div class="hero-pills">
+        <span>📄 Any contract</span>
+        <span>⚡ ~60 second risk brief</span>
+        <span>🔒 Stays on your device</span>
+      </div>
+      <p class="trust-line">No account required. Your contract text never leaves your phone unless you choose to save it.</p>
+      <div class="hero-actions">
+        <button id="installBtn" type="button" class="ghost hidden">Install app</button>
+        <button id="resetBtn" type="button" class="ghost">Clear everything</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <section class="card step-card">
+        <div class="step-head"><span class="step-num">1</span><h2>Add the contract</h2></div>
+        <p class="muted">Use your camera, upload screenshots, or paste the contract text. OCR runs locally in your browser.</p>
+        <label class="upload-box" for="imageInput">
+          <input id="imageInput" type="file" accept="image/*" capture="environment" multiple />
+          <span class="upload-icon" aria-hidden="true">📸</span>
+          <span class="upload-title">Tap to take photos or choose images</span>
+          <small>Best with 1–5 clear, well-lit pages</small>
+        </label>
+        <div id="previewList" class="preview-list"></div>
+        <button id="ocrBtn" class="secondary">Extract text from images</button>
+        <p id="ocrStatus" class="status muted">No images processed yet.</p>
+
+        <div class="divider"><span>or</span></div>
+
+        <label for="contractText" class="field-label">Paste contract text</label>
+        <textarea id="contractText" rows="10" placeholder="Paste the contract text here if you already have it."></textarea>
+        <button id="sampleBtn" type="button" class="ghost">Try a sample contract →</button>
+      </section>
+
+      <section class="card step-card">
+        <div class="step-head"><span class="step-num">2</span><h2>Add a little context</h2></div>
+        <p class="muted">A few renter details sharpen the risk brief. Skip any that don’t apply.</p>
+        <div class="form-grid">
+          <label>
+            <span>What are you signing?</span>
+            <select id="contractType">
+              <option value="Apartment lease">Apartment lease</option>
+              <option>Lease renewal</option>
+              <option>Roommate / co-signer addendum</option>
+              <option>Sublet agreement</option>
+              <option>Freelance / contractor agreement</option>
+              <option>Service contract</option>
+              <option>NDA / confidentiality agreement</option>
+              <option>Employment offer / contract</option>
+              <option>Purchase or sales agreement</option>
+              <option>Terms of service</option>
+              <option>Other contract</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Which side are you on?</span>
+            <select id="userRole">
+              <option value="Renter / tenant">Renter / tenant</option>
+              <option>Roommate</option>
+              <option>Co-signer / guarantor</option>
+              <option>Parent helping review</option>
+            </select>
+          </label>
+        </div>
+
+        <label for="stateSelect" class="field-label">Which state applies, if relevant?</label>
+        <select id="stateSelect">
+          <option value="Massachusetts">Massachusetts</option>
+          <option>New York</option>
+          <option>California</option>
+          <option>Texas</option>
+          <option>Florida</option>
+          <option>Illinois</option>
+          <option>Other / not sure</option>
+        </select>
+
+        <label for="mainConcern" class="field-label">What worries you most?</label>
+        <select id="mainConcern">
+          <option value="General contract review">General contract review</option>
+          <option>Security deposit</option>
+          <option>Late fees / extra charges</option>
+          <option>Early termination / lease break</option>
+          <option>Landlord entry / privacy</option>
+          <option>Pets / roommates</option>
+          <option>Utilities / hidden costs</option>
+        </select>
+
+        <button id="analyzeBtn" class="primary">Build my risk brief →</button>
+        <p class="small muted reassure">⚖️ Informational risk spotting. Not legal advice. For a contract you can’t afford to get wrong, talk to a licensed attorney.</p>
+      </section>
+    </section>
+
+    <section id="resultsCard" class="card hidden">
+      <div class="results-header">
+        <div>
+          <span class="eyebrow">Your risk brief</span>
+          <h2>Here’s what stood out</h2>
+        </div>
+        <div id="cautionBadge" class="badge caution-low">Caution: —</div>
+      </div>
+      <div class="summary-grid">
+        <div>
+          <h3>Document type</h3>
+          <p id="docTypeOut">—</p>
+        </div>
+        <div>
+          <h3>Main concern</h3>
+          <p id="concernOut">—</p>
+        </div>
+      </div>
+      <div class="summary-grid facts-grid">
+        <div class="box compact-box">
+          <h3>Rent found</h3>
+          <p id="rentOut">—</p>
+        </div>
+        <div class="box compact-box">
+          <h3>Deposit found</h3>
+          <p id="depositOut">—</p>
+        </div>
+        <div class="box compact-box">
+          <h3>Late fee found</h3>
+          <p id="lateFeeOut">—</p>
+        </div>
+        <div class="box compact-box">
+          <h3>Entry notice found</h3>
+          <p id="entryNoticeOut">—</p>
+        </div>
+      </div>
+      <div class="box bottom-line-box">
+        <h3>Bottom line</h3>
+        <p id="bottomLine">—</p>
+      </div>
+      <div>
+        <h3>What stands out in this contract</h3>
+        <div id="flagsList" class="flag-list"></div>
+      </div>
+      <div class="box">
+        <h3>Questions to ask before signing</h3>
+        <ul id="questionsList" class="question-list"></ul>
+      </div>
+      <div class="actions-row">
+        <button id="downloadBtn" type="button" class="secondary">⬇ Download brief</button>
+        <button id="copyBtn" type="button" class="secondary">📋 Copy questions</button>
+        <button id="saveBtn" type="button" class="ghost">Save brief</button>
+        <button id="loadBtn" type="button" class="ghost">Load saved brief</button>
+      </div>
+      <details class="raw-details">
+        <summary>Show extracted contract text</summary>
+        <pre id="extractedText"></pre>
+      </details>
+      <div class="upgrade-tease">
+        <strong>This is the free first-pass scan.</strong>
+        <p class="small muted">Want a deeper review with state-specific notes, sharper follow-up questions, and a shareable PDF? <a href="../before-i-sign-site/pricing.html">See the upgrade →</a></p>
+      </div>
+    </section>
+
+    <footer class="card footer-card">
+      <strong>Before I Sign</strong>
+      <p class="small muted">Informational contract-risk review only. Not legal advice. Don’t rely on this for a high-stakes dispute — talk to a licensed attorney.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

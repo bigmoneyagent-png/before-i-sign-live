@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Before I Sign — Pricing</title>
+  <meta name="description" content="Try free. Pay $19 once for a deeper lease risk brief. Refund if it didn’t help." />
+  <style>
+    :root{--bg:#f7f4ee;--card:#fffdf9;--ink:#15202b;--muted:#56616d;--line:#e8e0d3;--accent:#1f3b73;--good:#0f7a4e}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+    .wrap{max-width:1040px;margin:0 auto;padding:24px 18px 64px}
+    .nav{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
+    .brand{font-weight:800}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 10px 30px rgba(21,32,43,.05)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .btn{display:inline-block;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid var(--line);transition:box-shadow .15s ease, transform .05s ease}
+    .btn:hover{box-shadow:0 6px 18px rgba(21,32,43,.08)}
+    .btn:active{transform:translateY(1px)}
+    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .btn.small{padding:10px 14px;font-size:.95rem}
+    h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:10px 0 14px;letter-spacing:-.02em}
+    h2{margin:0 0 8px}
+    .muted{color:var(--muted);line-height:1.6}
+    .price{font-size:2.4rem;font-weight:800;margin:6px 0 2px;letter-spacing:-.02em}
+    .price-sub{color:var(--muted);font-size:.95rem;margin-bottom:8px}
+    .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a5a27;font-weight:800}
+    .top{margin-bottom:24px}
+    ul{padding-left:20px;color:var(--muted);margin:8px 0 16px}
+    ul li{margin-bottom:6px}
+    .tier{position:relative;display:flex;flex-direction:column}
+    .tier .ribbon{position:absolute;top:-12px;right:18px;background:var(--accent);color:#fff;padding:4px 10px;border-radius:999px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+    .tier.featured{border:2px solid var(--accent);box-shadow:0 14px 30px rgba(31,59,115,.12)}
+    .tier .btn{margin-top:auto}
+    .check{color:var(--good);font-weight:800;margin-right:4px}
+    .guarantee{margin-top:24px;text-align:center;padding:18px;border:1px dashed var(--line);border-radius:18px;background:#fff}
+    .faq{margin-top:30px}
+    .faq details{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px}
+    .faq summary{font-weight:700;cursor:pointer;list-style:none}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:" +";color:var(--muted)}
+    .faq details[open] summary::after{content:" −"}
+    .faq p{color:var(--muted);margin:10px 0 0}
+    .footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+    .footer a{color:var(--accent);text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="nav">
+      <a class="brand" href="index.html" style="text-decoration:none;color:inherit">← Before I Sign</a>
+      <a class="btn small" href="before-i-sign-app/index.html">Try free</a>
+    </section>
+
+    <section class="card top">
+      <div class="eyebrow">Pricing</div>
+      <h1>Cheap insurance before you sign a lease.</h1>
+      <p class="muted" style="font-size:1.1rem">A real attorney costs $300–$1,500+ for a one-off lease review. We aim to catch the obvious traps for about 1% of that — in about a minute.</p>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <article class="card tier">
+        <div class="eyebrow">Free</div>
+        <div class="price">$0</div>
+        <div class="price-sub">No account, no credit card</div>
+        <p class="muted">A solid first-pass scan to see if anything jumps out before you sign the lease.</p>
+        <ul>
+          <li><span class="check">✓</span>Lease photo upload + OCR</li>
+          <li><span class="check">✓</span>Plain-English risk flags</li>
+          <li><span class="check">✓</span>Suggested questions to ask</li>
+          <li><span class="check">✓</span>Caution-level summary</li>
+        </ul>
+        <a class="btn" href="before-i-sign-app/index.html">Try the free scan</a>
+      </article>
+
+      <article class="card tier featured">
+        <span class="ribbon">Most popular</span>
+        <div class="eyebrow">Pro brief</div>
+        <div class="price">$19</div>
+        <div class="price-sub">One-time, per contract</div>
+        <p class="muted">A deeper, shareable lease brief — the version we’d send a friend before they signed.</p>
+        <ul>
+          <li><span class="check">✓</span>Everything in Free</li>
+          <li><span class="check">✓</span>Deeper, attorney-reviewed flag explanations</li>
+          <li><span class="check">✓</span>State-specific notes (where relevant)</li>
+          <li><span class="check">✓</span>Sharper follow-up questions</li>
+          <li><span class="check">✓</span>Downloadable PDF brief</li>
+          <li><span class="check">✓</span>Priority email support</li>
+          <li><span class="check">✓</span>7-day money-back guarantee</li>
+        </ul>
+        <a class="btn primary" href="checkout.html">Get my lease brief — $19</a>
+      </article>
+
+      <article class="card tier">
+        <div class="eyebrow">Attorney handoff</div>
+        <div class="price">$99+</div>
+        <div class="price-sub">Coming soon</div>
+        <p class="muted">For higher-stakes contracts where you want a real licensed attorney to take a look.</p>
+        <ul>
+          <li><span class="check">✓</span>Everything in Pro</li>
+          <li><span class="check">✓</span>Human attorney review</li>
+          <li><span class="check">✓</span>State-specific guidance</li>
+          <li><span class="check">✓</span>Suggested redlines</li>
+        </ul>
+        <a class="btn" href="before-i-sign-app/support.html">Get on the waitlist</a>
+      </article>
+    </section>
+
+    <div class="guarantee">
+      <strong>💚 Money-back guarantee.</strong>
+      <p class="muted" style="margin:6px 0 0">If the Pro brief didn’t help you spot or solve something in the lease, email us within 7 days and we’ll refund it. No forms, no hassle.</p>
+    </div>
+
+    <section class="faq">
+      <details>
+        <summary>Is $19 per contract or per month?</summary>
+        <p>Per contract, one-time. No subscription. Pay only when you have a contract worth checking.</p>
+      </details>
+      <details>
+        <summary>Why isn’t this free?</summary>
+        <p>The free version is a real risk scan — keep using it. The $19 tier funds deeper analysis (state notes, sharper question generation, attorney review of patterns) and signals serious users so we can keep improving the product.</p>
+      </details>
+      <details>
+        <summary>Do you store my contract?</summary>
+        <p>The free scan runs locally in your browser, so that version does not need us to store your contract. If you buy the paid brief, you may choose to submit the lease through our hosted intake form or by email so we can deliver the deeper review. We still do not train AI on your documents.</p>
+      </details>
+      <details>
+        <summary>Is this legal advice?</summary>
+        <p>No. We’re a contract risk-spotting tool, not a law firm. For high-stakes contracts, use this as a starting point and have a licensed attorney review.</p>
+      </details>
+    </section>
+
+    <section class="footer">
+      <div>
+        <strong>Before I Sign</strong><br />
+        <span class="muted">Informational review only. Not legal advice.</span>
+      </div>
+      <div>
+        <a href="index.html">Home</a> ·
+        <a href="before-i-sign-app/privacy.html">Privacy</a> ·
+        <a href="before-i-sign-app/terms.html">Terms</a> ·
+        <a href="before-i-sign-app/support.html">Support</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
