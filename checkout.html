@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Before I Sign — Get my Pro lease brief</title>
-  <meta name="description" content="Get a deeper plain-English lease risk brief in about a minute. $19 one-time, money-back guarantee." />
+  <title>Before I Sign — Get my Pro contract brief</title>
+  <meta name="description" content="Get a deeper plain-English contract risk brief in about a minute. $19 one-time, money-back guarantee." />
   <style>
     :root{--bg:#f7f4ee;--card:#fffdf9;--ink:#15202b;--muted:#56616d;--line:#e8e0d3;--accent:#1f3b73;--good:#0f7a4e}
     *{box-sizing:border-box}
@@ -48,8 +48,8 @@
 
     <section class="card">
       <div class="eyebrow">Get my Pro brief</div>
-      <h1>One lease. One deep risk brief.</h1>
-      <p class="muted">A plain-English breakdown of the lease clauses worth slowing down for, with sharper questions to ask before you sign — built to be cheap insurance, not a subscription trap.</p>
+      <h1>One contract. One deep risk brief.</h1>
+      <p class="muted">A plain-English breakdown of the contract clauses worth slowing down for, with sharper questions to ask before you sign — built to be cheap insurance, not a subscription trap.</p>
 
       <div class="price-row">
         <div class="price">$19</div>
@@ -57,7 +57,7 @@
       </div>
 
       <div class="summary">
-        <div class="row"><span>Pro lease risk brief</span><span>$19.00</span></div>
+        <div class="row"><span>Pro contract risk brief</span><span>$19.00</span></div>
         <div class="row"><span>State-specific notes</span><span>Included</span></div>
         <div class="row"><span>Downloadable PDF</span><span>Included</span></div>
         <div class="row"><span>Priority email support</span><span>Included</span></div>
@@ -74,12 +74,12 @@
       </ul>
 
       <div class="cta-row">
-        <a class="btn primary" href="#" id="checkoutCta">Pay $19 and build my lease brief →</a>
+        <a class="btn primary" href="#" id="checkoutCta">Pay $19 and build my contract brief →</a>
         <a class="btn" href="intake.html">See the intake step</a>
       </div>
 
       <div class="notice" id="checkoutStatus">
-        <strong>Ready to launch:</strong> payment is live. After checkout, send buyers to the intake form or the fallback support email so the lease brief can be turned around within 24 hours.
+        <strong>Ready to launch:</strong> payment is live. After checkout, send buyers to the intake form or the fallback support email so the contract brief can be turned around within 24 hours.
       </div>
 
       <div class="reassure">
@@ -111,7 +111,7 @@
     const status = document.getElementById('checkoutStatus');
 
     if (cfg.priceLabel) {
-      cta.textContent = `Pay ${cfg.priceLabel} and build my lease brief →`;
+      cta.textContent = `Pay ${cfg.priceLabel} and build my contract brief →`;
     }
 
     if (cfg.paymentUrl) {
@@ -120,7 +120,7 @@
     } else {
       cta.addEventListener('click', function (e) {
         e.preventDefault();
-        alert("Checkout is almost ready — add a Stripe or Gumroad link in before-i-sign-site/config.js and this button will go live instantly.\n\nThe free lease scan already works from the home page.");
+        alert("Checkout is almost ready — add a Stripe or Gumroad link in before-i-sign-site/config.js and this button will go live instantly.\n\nThe free contract scan already works from the home page.");
       });
     }
   </script>

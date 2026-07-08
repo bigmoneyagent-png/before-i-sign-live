@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Before I Sign — Send your lease</title>
-  <meta name="description" content="After payment, here’s how to send your lease for a deeper Before I Sign brief." />
+  <title>Before I Sign — Send your contract</title>
+  <meta name="description" content="After payment, here is how to send your contract for a deeper Before I Sign brief." />
   <style>
     :root{--bg:#f7f4ee;--card:#fffdf9;--ink:#15202b;--muted:#56616d;--line:#e8e0d3;--accent:#1f3b73;--accent2:#b06a2b;--good:#0f7a4e}
     *{box-sizing:border-box}
@@ -38,7 +38,7 @@
 
     <section class="card">
       <div class="eyebrow">Paid intake</div>
-      <h1>Send your lease for the deeper brief.</h1>
+      <h1>Send your contract for the deeper brief.</h1>
       <p class="muted">This is the page buyers see right after payment. It’s built to work two ways: plug in an external intake form, or use the fallback email instructions below.</p>
 
       <div class="grid">
@@ -49,8 +49,8 @@
         </div>
         <div class="step">
           <div class="step-num">2</div>
-          <h3>Send the lease</h3>
-          <p class="muted">Either redirect to a Tally/Typeform upload form, or have the buyer email the lease and payment receipt.</p>
+          <h3>Send the contract</h3>
+          <p class="muted">Either redirect to a Tally/Typeform upload form, or have the buyer email the contract and payment receipt.</p>
         </div>
         <div class="step">
           <div class="step-num">3</div>
@@ -70,7 +70,7 @@
 
       <div class="notice">
         <strong>Fallback email instructions</strong>
-        <p class="muted" style="margin:8px 0 0">If you are not using a form yet, have buyers email: (1) their lease PDF or photos, (2) the property state, (3) their main concern, and (4) their payment receipt screenshot.</p>
+        <p class="muted" style="margin:8px 0 0">If you are not using a form yet, have buyers email: (1) their contract PDF or photos, (2) the state or governing law if relevant, (3) their main concern, and (4) their payment receipt screenshot.</p>
       </div>
     </section>
 
@@ -99,7 +99,7 @@
 
     if (cfg.intakeUrl) {
       intakeCta.href = cfg.intakeUrl;
-      status.innerHTML = `<strong>Ready to launch:</strong> intake is wired. Buyers can submit their lease directly after payment.`;
+      status.innerHTML = `<strong>Ready to launch:</strong> intake is wired. Buyers can submit their contract directly after payment.`;
     } else {
       intakeCta.addEventListener('click', function (e) {
         e.preventDefault();
@@ -108,7 +108,7 @@
     }
 
     const supportEmail = cfg.supportEmail || 'support@beforeisign.app';
-    emailCta.href = `mailto:${supportEmail}?subject=Before%20I%20Sign%20paid%20lease%20brief&body=Hi,%0D%0A%0D%0AI%20paid%20for%20the%20Pro%20lease%20brief.%20Attached%20are%20my%20lease%20and%20payment%20receipt.%0D%0A%0D%0AState:%0D%0AMain%20concern:%0D%0ADeadline%20to%20sign:%0D%0A`;
+    emailCta.href = `mailto:${supportEmail}?subject=Before%20I%20Sign%20paid%20contract%20brief&body=Hi,%0D%0A%0D%0AI%20paid%20for%20the%20Pro%20contract%20brief.%20Attached%20are%20my%20contract%20and%20payment%20receipt.%0D%0A%0D%0AState%20or%20governing%20law:%0D%0AMain%20concern:%0D%0ADeadline%20to%20sign:%0D%0A`;
   </script>
 </body>
 </html>
